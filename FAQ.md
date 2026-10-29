@@ -25,7 +25,7 @@ It needs every set's data. Usually it is a ready-made pack of a few MB; if that 
 The translated image only shows when Scryfall has a good scan of it; otherwise the English image shows, with the translated name. See [Languages](Languages).
 
 ### How do I show my pull to friends?
-**📤 Share** on a card's details or on an opening's summary makes a picture of it: copy it and paste it into Discord (the #medias channel), WhatsApp or anywhere, or save it. See [Sharing a pull](Collection-and-Binders#sharing-a-pull).
+**📤 Share** on a card's details, on an opening's summary or on the Stats screen makes a picture of it: copy it and paste it into Discord (the #medias channel), WhatsApp or anywhere, or save it. See [Sharing a pull](Collection-and-Binders#sharing-a-pull).
 
 ### Can I play offline?
 Yes, on the data and images you already have.
