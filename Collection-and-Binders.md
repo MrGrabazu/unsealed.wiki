@@ -16,7 +16,9 @@ Your bookcase: every set you own at least one card of (tokens and art cards incl
 A set is shown in a split screen: the binder (or another view) on the left, the **Completion panel** on the right, which stays in view while the page scrolls:
 - the set's symbol, name and year;
 - a golden **ring** with the completion of the section shown;
-- the details by rarity, the market value and the buyback value;
+- the details by rarity;
+- a **Foils** section: the cards printed in foil that you own in foil, in total and by rarity (as the foil achievements count them);
+- the market value and the buyback value;
 - **Sell the set's duplicates · amount**, **Sell…** (see [Seals and Economy](Seals-and-Economy#selling-cards)), and **Buy boosters of this set** (opens the Boosterium on it);
 - the set's **guest series**, with how many of their cards you own (each opens its binder).
 
@@ -37,7 +39,7 @@ The last three are described in [Groups, Scenes and Assemblies](Groups-Scenes-an
 - Each set has its own **cover**, color and material (grained stitched leather, canvas, glossy vinyl, suede), always the same.
 - Every card has its **place**, in collector number order.
 - A **missing card** is a scrap of paper hastily cut and slipped into the pocket, with its name and number handwritten — always the same scrap for the same card.
-- Nothing else is written on the pages, like a real binder: the number, name and price show when you hover a card. Click a card for its details.
+- Nothing else is written on the pages, like a real binder: the number, name and price show when you hover a card. A card you own in foil is shown in foil, at its **foil price**. Click a card for its details.
 - Turn the pages with the big arrows on the sides or **← / →**.
 - **Sections** start on a new page, with a tab above the binder to jump to each; the completion bar follows the section shown ("Tokens · 5 / 18").
 
@@ -56,7 +58,7 @@ The last three are described in [Groups, Scenes and Assemblies](Groups-Scenes-an
 
 ### The grid
 
-The same cards in a grid, with filters (owned, missing, foil…) and a **Sell** button on each card. Foil copies shimmer.
+The same cards in a grid, with filters (owned, missing, foil…) and a **Sell** button on each card. Foil copies shimmer, and show their foil price.
 
 ## All sets
 
@@ -84,5 +86,20 @@ Click any card for its details:
 - **every printing** of the card (set, number, year, price, whether it is in the game, copies owned).
 - **Double-faced cards**: a *Turn over* button (also in the collection and during openings).
 - **Cards printed sideways** (split cards, Rooms, battles, planes, aftermath and flip cards): a round button turns the image to read it.
+- **📤 Share**, under the image: see [Sharing a pull](#sharing-a-pull).
+
+## Sharing a pull
+
+The game has no server, so a pull is shared as a **picture**: **📤 Share** on a card's details (the card on its own) or on an opening's summary (the whole booster) opens a window with the picture as it will look, and:
+
+- **Copy the picture**, then paste it (Ctrl+V) into Discord — the game's **#medias** channel — WhatsApp or anywhere else;
+- **Save the picture**, in your Pictures, in an *Unsealed* folder (never replacing an earlier one), then **Show in its folder**.
+
+| Picture | What it shows |
+|---|---|
+| **A card** | The card large, its name followed by its tags (*Foil*, a special foil's name, *New*), its set, number and rarity, and its market value in Seals |
+| **A booster** | The set and kind of booster, its value and its gain or loss on its price, its best card large with its name, and every card of the booster in the order they came |
+
+Opened from a booster, a card's picture shows the finish it was pulled in; otherwise, foil if you own a foil copy. A foil gets a rainbow halo around it. The card images are drawn **whole and unaltered**: their artist and copyright stay visible. The game's name and address, and the Fan Content Policy notice, are at the bottom.
 
 Text and printings come from Scryfall on demand; offline, only the game's own data shows.

@@ -64,6 +64,7 @@ Once every card is seen, each card has a **Sell** button (at the buyback price s
 When the last card is gone, the summary shows:
 - on the left, your **hand** of cards (click one for its details, sell them one by one);
 - on the right, the booster's **value**, the **gain or loss** on its price today, the **new cards** and new foils, the **best card**, what the Boosterium would pay, and your **bets** settled;
+- **📤 Share**: the whole booster as a picture, to paste into Discord or WhatsApp (see [Sharing a pull](Collection-and-Binders#sharing-a-pull));
 - **Sell the set's duplicates · amount**, **Open the next** (same set and kind; it stays sealed so you can set your bets), the other way of opening, and back to the reserve.
 
 ## Quick opening
