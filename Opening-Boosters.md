@@ -1,0 +1,80 @@
+# Opening Boosters
+
+## The reserve
+
+The **Open boosters** tab is your **reserve**: every sealed booster you own stands there in its wrapper, with how many you have. Pick one and it floats in the light on the right, with:
+- what you **paid**, what it **sells back** for today, and the gain or loss;
+- its price trend;
+- **Open one**, **⚡ Quick opening**, **×10** and **×100** batches, and **Sell** (back to the Boosterium at 80 % of its price).
+
+A *More boosters?* slot leads to the Boosterium.
+
+| Key | Action |
+|---|---|
+| ⏎ | Open one |
+| Q | Quick opening |
+
+## The opening table
+
+Opening a booster brings it to the table: the sealed booster alone under the light, with its price, its buyback value and how many are left. On the right, the **bet panel** (see [Bets](Bets)).
+
+A booster is **only used up when you tear it**: until then you can go back to the reserve. The cards are drawn at that moment.
+
+### In 3D (default)
+
+- The booster **tilts towards the mouse** and shakes when you hold it.
+- **Tear** the top strip by dragging along it, or simply **click** the booster (or press **Space**, or *Tear the booster*): it tears from the side you clicked.
+- The pile of cards slides out of the back of the wrapper, like a real booster; the empty wrapper falls, the pile comes closer and **turns over** to show its first card.
+- **Drag** the top card away in any direction (or click, or **Space**): the next one shows. Cards are thick and rigid; foils shimmer as you move the mouse.
+- The cards you have seen line up in a narrow column on the right edge of the scene (latest on top, click for its details).
+- The last card stays a moment, then flies away, and the summary appears.
+
+The 3D opening can be turned off in *Options* (it also falls back to the classic one on computers without WebGL2).
+
+### Classic
+
+The booster tears on a click; the cards form a face-down pile; a click (or Space) turns the top card over, another sets it in the row below.
+
+### Reveal order
+
+Cards come in the order of a **real booster of their kind**:
+
+| Booster | Order |
+|---|---|
+| Draft and the oldest boosters | Commons, uncommons, the rare or mythic, the foil, the basic land |
+| Play | Commons, the Special Guest / The List card, uncommons, the wildcard, the rare or mythic, the land, the foil wildcard |
+| Set | The land, commons and uncommons, the showcase common/uncommon, the wildcards, the rare or mythic, the foil, then The List card |
+| Collector | By rarity, commons first |
+
+The token always comes last. An art card opens a Set booster, and comes just before the token elsewhere.
+
+### New cards
+
+- A card you never owned wears a **New** badge; the **first foil** of a card you only had in normal wears **New foil**.
+- As it is revealed, a ribbon says **✦ New card** (with the name of its special foil, if any) or **✦ First foil of this card**, with two rising notes for the notable ones.
+- Rares, mythics and foils glow; big cards ring a bell.
+
+### Selling during the opening
+
+Once every card is seen, each card has a **Sell** button (at the buyback price shown), and **Sell the whole booster** sells all remaining cards (click twice to confirm).
+
+## The summary
+
+When the last card is gone, the summary shows:
+- on the left, your **hand** of cards (click one for its details, sell them one by one);
+- on the right, the booster's **value**, the **gain or loss** on its price today, the **new cards** and new foils, the **best card**, what the Boosterium would pay, and your **bets** settled;
+- **Sell the set's duplicates · amount**, **Open the next** (same set and kind; it stays sealed so you can set your bets), the other way of opening, and back to the reserve.
+
+## Quick opening
+
+**⚡ Quick opening** skips the tearing and the pile: the booster is drawn at once and its cards are dealt straight onto the summary, in the order of a real booster, with the sound of the best card. After a quick opening, *Open the next* stays quick, and **✨ Animated opening** brings back the 3D.
+
+## Batches (×10, ×100)
+
+Opens many boosters in a row with a fast animation that **slows down only on the big cards** (mythics, rare foils, cards worth 500 Seals or more). Below the booster being opened, the boosters already opened pile up (latest on top), each with its value, its new cards and its cards in small; click one for its details. The batch stops cleanly if your stock runs out.
+
+The final summary gives the total value, the new cards, the best pulls, and *Sell the set's duplicates*. Achievement notifications wait until the summary, so nothing is spoiled.
+
+## Achievements and spoilers
+
+Nothing gives a pull away before you see it: each card's events are sent **when it is revealed**, and the booster's events with the last card. Your balance does not move either: bet winnings are paid once every card is seen.

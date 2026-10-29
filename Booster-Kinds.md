@@ -1,0 +1,78 @@
+# Booster Kinds
+
+Every booster is drawn from the **real booster configuration** published by MTGJSON: its **sheets** (the common sheet, the rare/mythic sheet, the foil sheet…), the weight of every card on each sheet, and the possible **variants** of the booster's contents with their own weights. Before any configuration enters the game, it is checked by **simulating tens of thousands of boosters** and comparing the observed rates with the expected ones; a kind that fails is left out.
+
+## The kinds
+
+| Kind | What it is | Sets |
+|---|---|---|
+| **Play** | Today's main booster (since 2024) | Recent sets |
+| **Draft** | The classic booster, made to be drafted | Most sets until 2024 |
+| **Set** | The booster made to be opened for fun (2020–2024) | Sets of that period |
+| **Booster** (default) | The single booster of the oldest sets, before draft boosters existed | 1993–1995 |
+| **Collector** | Nearly all foil, special treatments, extended art… | Since 2019 |
+| **Special Edition Collector** | The Lord of the Rings' special collector | LTR |
+| **Six-card booster** | A six-card booster | Sets of 2009–2013 (Zendikar, Innistrad, Return to Ravnica, the core sets Magic 2010 to 2014…) |
+| **Theme booster** | 35 cards of one color, guild or theme | Sets of 2018–2022 |
+| **Jumpstart** | Themed half-decks of 20 cards | Jumpstart sets, and some sets' Jumpstart boosters |
+| **Mirran / Phyrexian** | The two faction boosters | Mirrodin Besieged |
+| **Premium** | Premium Foil boosters | Shards of Alara |
+| **Value** | A smaller booster | Bloomburrow |
+| **Japanese boosters** | See below | War of the Spark, Ikoria, Strixhaven |
+| **Box topper** | Never sold: given with each full box opened | 11 sets |
+
+## What completing a set means
+
+A set's **completion** counts the cards of its **main boosters**: its usual ones (Play, Draft, Set, the old single booster) when it has any; else every kind but its collectors (Jumpstart); else its collectors (Doctor Who, Fallout, sold only in Collector boosters).
+
+Cards found only in other kinds (showcase, borderless, special foils of the Collector boosters…) have their own section, **Collector extras**, outside completion: they are collected too, with their own achievements.
+
+## Tokens
+
+The real boosters hold a token or an ad card; here, **every booster gets a token** of its set, all tokens being equally likely. It is foil **once in 15 boosters**, and **always** foil in Collector boosters. Tokens have their own binder section, outside completion.
+
+## Art cards
+
+Recent sets have **art cards** (an illustration, sometimes with a gold-stamped artist **signature**), like the real boosters:
+
+| Booster | Art card |
+|---|---|
+| Set booster | One in every booster, signed 1 time in 20 |
+| Play booster of sets released before Aetherdrift (Feb. 2025) | 30 % of boosters, plus 5 % signed |
+| Collector booster since Aetherdrift | 45 % of boosters, plus 5 % signed (estimated) |
+
+In a real Play or Collector booster the art card takes the token's place; here it comes along with it. Art cards have their own binder section, outside completion; the signed version has a golden sheen and a *Signed* badge.
+
+## Guest cards
+
+Many boosters give cards of **another set**: Special Guests, The List, bonus sheets (Mystical Archive, Retro Artifacts, Multiverse Legends, Expeditions, Masterpieces…), or the Commander cards of a Collector booster. They are drawn at their real rates, and each **series** has its own binder (see [Collection and Binders](Collection-and-Binders#guest-series)).
+
+## Box toppers
+
+The game does not sell boxes, but it **counts the boosters you open**, per set and kind. Every time you have opened a **full box** of a kind whose real box holds a box topper, you get that **box topper**, as with a real box:
+
+- Box sizes come from MTGJSON: 36 Play or Draft boosters, 30 Set boosters, 12 Collector boosters, 24 for Masters sets…
+- A box topper is a small real booster (one card, or two Expeditions in a Zendikar Rising Collector box, a foil one in Lost Caverns'), drawn at its own rates.
+- 11 sets have them: Double Masters, Ultimate Masters, Ikoria, Zendikar Rising, Crimson Vow, Unfinity, Dominaria United, The Lord of the Rings, The Lost Caverns of Ixalan, Aetherdrift, The Hobbit.
+- **Opened** boosters count, not bought ones. Boosters opened before box toppers existed in the game count too.
+- A box topper arrives in your reserve with a toast; it **cannot be sold** (its cards can), bought, or bet on, and opening it does not count towards the next box.
+- The **gauge** ("Box topper in 14 boosters") shows in the reserve and the Boosterium.
+- Its cards have their own binder section, **outside completion**.
+
+## Japanese boosters
+
+The game sells no booster per language. But three sets have a **Japanese booster** whose contents differ from the English one, so it is offered apart (right after its English kind):
+
+| Set | Booster | What it adds | How often |
+|---|---|---|---|
+| **War of the Spark** | Japanese draft booster | Each of the 36 planeswalkers may come in an **alternate-art version drawn by a Japanese artist** (Liliana by Yoshitaka Amano among them), in normal or foil | About 1 booster in 2 |
+| **Ikoria** | Japanese draft and collector boosters | The **Godzilla series** (cards no. 370 to 387), bearing the Japanese names of the films' monsters | Draft: 1 in 7; collector: 1 in 4 |
+| **Strixhaven** | Japanese draft and set boosters | The **Japanese Mystical Archive** (STA no. 64 to 126), alternate art by Japanese artists | About 1 in 2 |
+
+How to tell a War of the Spark alternate-art planeswalker: a **★ after its collector number**, a **manga-style illustration**, and the **artist's name written in Japanese** on the card.
+
+Japanese boosters behave like their English kind (reveal order, art cards, curiosities, wrapper). Their cards **come out in Japanese** (name and image), whatever the card language chosen; your binder keeps the card language you chose. Their own cards are collector extras, outside completion.
+
+## Numbered cards
+
+Some printings exist in only a few copies (*serialized* cards). See [Cards, Prices and Printings](Cards-Prices-and-Printings#limited-print-runs).
