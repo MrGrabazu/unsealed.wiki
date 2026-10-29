@@ -4,13 +4,16 @@ Beyond completing a set, some cards belong together. These views appear in a set
 
 ## Groups
 
-A set's **Groups** view gathers what can be collected inside it, of three sorts, each with its badge:
+A set's **Groups** view gathers what can be collected inside it, of four sorts, each with its badge:
 
 | Sort | Badge | What it is |
 |---|---|---|
 | **Cycles** | ◆ gold | Cards made as a series: Amonkhet's five Gods, its Cartouches, Forgotten Realms' chromatic dragons… About 1,540 cycles in 162 sets, from the MTG Wiki |
 | **Story spotlights** | ¶ parchment | The set's story told card after card, in its order (37, including War of the Spark's three acts) |
 | **Ours** | U wax seal | Groups made for the game (below) |
+| **Drops** | ✦ violet | Secret Lair only: each drop as it was sold, its foil "★" version as its premium printing (see [Secret Lair](Booster-Kinds#secret-lair)) |
+
+With many groups (Secret Lair's hundreds of drops), a search field finds one by name.
 
 ### How a group fills
 
@@ -31,7 +34,7 @@ The view shows one plate per group (its gauge, its cards side by side — missin
 
 ### Achievements
 
-Cycles have their own achievements (from 1 to 500 cycles, every cycle of a set, prestige, old sets, mythic cycles, land cycles…). Story spotlights and our groups do not count for them.
+Cycles have their own achievements (from 1 to 500 cycles, every cycle of a set, prestige, old sets, mythic cycles, land cycles…). Story spotlights, our groups and Secret Lair drops do not count for them.
 
 ## Scenes
 

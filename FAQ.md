@@ -33,6 +33,8 @@ Yes, on the data and images you already have.
 ### Where are my games saved?
 Each game is a file in the game's data folder; every action is saved at once. Save points are copies you can load later.
 
+### Can I take my game to another computer?
+Yes: *Load a game* → **Export**, then **Import a game…** on the other computer. See [Getting Started](Getting-Started#playing-on-another-computer).
 ### Windows warns me about the installer / macOS refuses to open the app.
 The game is not code-signed (that costs money). Windows: *More info* → *Run anyway*. macOS: right-click → *Open*, or `xattr -cr /Applications/Unsealed.app`. See [Getting Started](Getting-Started).
 

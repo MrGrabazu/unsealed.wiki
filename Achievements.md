@@ -120,6 +120,13 @@ Amounts are in Seals.
 | Double Cycle | Complete a cycle of 10 cards or more. | uncommon | 2 × Play booster (newest set) |
 | Mythic Cycle | Complete a cycle whose cards are all mythic rares. | rare | 1 × Collector booster (newest set) |
 | Land Surveyor | Complete a cycle of lands. | common | 1,000 Seals |
+| Into the Lair | Open a Secret Lair booster. | common | 500 Seals |
+| Lair Regular | Open 100 Secret Lair boosters. | rare | 3 × secret-lair booster (SLD) |
+| Drop Collector | Complete a Secret Lair drop. | uncommon | 1 × secret-lair booster (SLD) |
+| Drop Curator | Complete 5 Secret Lair drops. | rare | 3 × secret-lair booster (SLD) |
+| Keeper of the Lair | Complete 25 Secret Lair drops. | mythic | 25,000 Seals + 5 × secret-lair booster (SLD) |
+| Shiny Drop | Complete a Secret Lair drop with every card in its finest printing, in foil when it has one. | rare | 3 × secret-lair booster (SLD) |
+| Something in the Lair | Find a Secret Lair card in another set's booster. | rare | 2,000 Seals |
 | Achiever | Unlock 10 achievements. | uncommon | 3 × Play booster (newest set) |
 | Completionist | Unlock 25 achievements. | rare | 10 × Play booster (newest set) |
 | Overachiever | Unlock 50 achievements. | mythic | 5 × Collector booster (newest set) |

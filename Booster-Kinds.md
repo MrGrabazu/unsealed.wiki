@@ -20,6 +20,7 @@ Every booster is drawn from the **real booster configuration** published by MTGJ
 | **Value** | A smaller booster | Bloomburrow |
 | **Japanese boosters** | See below | War of the Spark, Ikoria, Strixhaven |
 | **Box topper** | Never sold: given with each full box opened | 11 sets |
+| **Secret Lair booster** | Made up by the game, see below | Secret Lair |
 
 ## What completing a set means
 
@@ -72,6 +73,18 @@ The game sells no booster per language. But three sets have a **Japanese booster
 How to tell a War of the Spark alternate-art planeswalker: a **★ after its collector number**, a **manga-style illustration**, and the **artist's name written in Japanese** on the card.
 
 Japanese boosters behave like their English kind (reveal order, art cards, curiosities, wrapper). Their cards **come out in Japanese** (name and image), whatever the card language chosen; your binder keeps the card language you chose. Their own cards are collector extras, outside completion.
+
+## Secret Lair
+
+Secret Lair cards are sold **drop by drop**, never in boosters. To let you hunt them, the game offers a **Secret Lair booster that does not exist**: Unsealed made it up, and **its odds are the game's, not Wizards'** (the Boosterium and the reserve say so).
+
+- **About 2,800 cards**, from every drop since 2019.
+- Their real rarity means little (nearly all rare or mythic), so in this booster a card's **rarity comes from its market price**: the cheapest are commons, the dearest mythics. As prices move, a card may change rarity.
+- A booster holds **5 cards and a token**: 3 commons, **a foil of any rarity** (mostly commons, a mythic now and then), and **an uncommon, a rare or a mythic**. Cards printed only in foil come from the foil slot.
+- It costs about the price of a Collector booster, its wrapper is the Collector's black lacquer, and it opens like any other (3D, quick, batches, bets).
+- In the collection, Secret Lair has its binder like any set, and each **drop** is a group to complete in the **Groups** view (see [Groups](Groups-Scenes-and-Assemblies#groups)). About 500 cards whose drop is unknown are only in the binder.
+- **A Secret Lair card may hide in any other booster**: a tiny chance, about 1 booster in 1,000 and 1 Collector booster in 100 (never in a box topper). It comes last, just before the token, announced by a violet ribbon, and joins your Secret Lair binder. Mostly a cheap one, sometimes a foil, very rarely a mythic. It does not count for bets on that booster.
+- Secret Lair has its own achievements: opening Secret Lair boosters, completing drops, a drop in its finest printings, and finding a Secret Lair card in another booster.
 
 ## Numbered cards
 

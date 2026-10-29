@@ -35,6 +35,10 @@ The game runs **fullscreen** by default, like a game. **F11** switches between f
 
 The round **save** button at the top makes a **save point**: a copy of the game, as it is now, that you can load later from *Load a game*. A toast confirms it. *Continue* still resumes the original game, not the copy.
 
+### Playing on another computer
+
+In *Load a game*, **Export** copies a game into one file, `Unsealed - <name>.unsealed`, in your **Documents**, *Unsealed* folder (*Show in folder* opens it). Carry that file to the other computer (USB stick, cloud, e-mail…), then use **Import a game…** there: at the bottom of *Load a game*, or in the menu when that computer has no game yet. The imported game is a new save, first in the list. It is a copy: nothing is kept in sync between the two computers.
+
 ## The screen
 
 - **Top strap**: the logo, the current tab's name, then your **resources**: your Seals (with what your collection earns per minute), your sealed boosters, and the buyback value of your collection. Then sound on/off, save point and menu.
