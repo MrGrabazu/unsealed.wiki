@@ -33,6 +33,9 @@ Yes, on the data and images you already have.
 ### Where are my games saved?
 Each game is a file in the game's data folder; every action is saved at once. Save points are copies you can load later.
 
+### The Comptoir looks different today!
+On a few days of the year (Halloween, Christmas, Easter), the Comptoir dresses up. Nothing changes in the game itself, and *Options › Seasonal decorations* turns it off.
+
 ### Can I take my game to another computer?
 Yes: *Load a game* → **Export**, then **Import a game…** on the other computer. See [Getting Started](Getting-Started#playing-on-another-computer).
 ### Windows warns me about the installer / macOS refuses to open the app.
