@@ -11,6 +11,8 @@ Your bookcase: every set you own at least one card of (tokens and art cards incl
 - **Hover** a binder for its card: completion, rares and mythics, collector extras, tokens, art cards, copies (and foils), boosters opened, market value, buyback value and best card.
 - **Click** it to open its binder.
 
+The first time the library is read in a session, the bookcase stays in the dark while the librarian shelves the binders: you see their outlines in gold and a candle wandering from shelf to shelf. Afterwards, the last library read shows at once.
+
 ## A set
 
 A set is shown in a split screen: the binder (or another view) on the left, the **Completion panel** on the right, which stays in view while the page scrolls:
