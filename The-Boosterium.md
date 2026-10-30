@@ -27,7 +27,7 @@ Under the products:
 
 ## Buying
 
-One action: **Buy · total**, with a quantity from 1 to 100, and **Open now** to open the first one right after buying. Boosters go to your **reserve** (the *Open boosters* tab).
+One action: **Buy · total**, with a quantity from 1 to 100, and **Open now** to open the first one right after buying. Boosters go to your **reserve** (the *Open boosters* tab), and a *Purchase made* note says how many came in.
 
 A purchase can be **undone within 5 minutes**, while all of its boosters are still sealed, for a 5 % fee (see [History and Undo](History-and-Undo)).
 
