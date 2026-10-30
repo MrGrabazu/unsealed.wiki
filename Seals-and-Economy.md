@@ -34,7 +34,10 @@ Ways to sell:
 - **One card**: its *Sell* button in the grid of a set, or under each card after an opening.
 - **The whole booster** you just opened (during the opening, once every card is seen).
 - **The duplicates** of a set (*Sell the set's duplicates*): keeps **one copy of each card**, the foil one if you have it, and sells everything else that has a buyback value. Available on a set's *Completion* panel, and on the summary of an opening or a batch. A window then lists what was sold, most valuable first.
+- **Every duplicate you own** (*Sell all duplicates · amount*, in the Collection bar, on the library and on *All sets*, shown only when you have some): the same rule, across every binder at once, so you don't have to open each set to find where your duplicates are. Click twice to confirm.
 - **Sell…** on a set: pick what to sell (all cards, commons, uncommons, rares, mythics, other rarities, tokens, art cards), with *Keep one copy of each card* ticked by default.
+
+A sale without a window of its own (one card, a booster, a set's duplicates from a summary, a sealed booster) is confirmed by a toast at the bottom of the screen, like a purchase.
 
 A sale can be **undone** for a while, at a cost (see [History and Undo](History-and-Undo)).
 

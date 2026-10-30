@@ -27,7 +27,7 @@ After that, the data refreshes itself in the background at most once a day, whil
 - **About**: credits, licenses, the Fan Content Policy notice, links to Discord and GitHub.
 - **Quit**.
 
-The game runs **fullscreen** by default, like a game. **F11** switches between fullscreen and windowed at any time and remembers your choice.
+The game runs **fullscreen** by default, like a game. **F11** (**Ctrl+Cmd+F** on macOS, where the F keys control brightness and volume) switches between fullscreen and windowed at any time and remembers your choice.
 
 ## Saving
 
