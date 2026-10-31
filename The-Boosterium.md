@@ -23,7 +23,8 @@ On the right: the set's illustration and symbol, its release date, then its **pr
 
 Under the products:
 - the **box topper gauge** when that kind of booster's box holds one (see [Booster Kinds](Booster-Kinds#box-toppers));
-- for a **Japanese booster**, a note on why it is offered and what it may give (see [Booster Kinds](Booster-Kinds#japanese-boosters)).
+- for the boosters of War of the Spark, Ikoria and Strixhaven where a card from Japan may hide, a note on what it may be and how often (see [Booster Kinds](Booster-Kinds#japanese-boosters));
+- for the Secret Lair booster, a note saying it is made up by the game.
 
 ## Buying
 
@@ -50,4 +51,3 @@ Each kind has its own **wrapper**, so the kinds of a set tell apart at a glance 
 | Set, Premium | Brighter foil, silver ribbon and edges |
 | Collector (and its editions) | Black lacquer, golden serrated edges, holographic rule, rainbow ribbon |
 | Box topper | "Prism": pearly white lacquer, a slowly turning rainbow, black and gold ribbon |
-| Japanese boosters | The wrapper of their English kind |

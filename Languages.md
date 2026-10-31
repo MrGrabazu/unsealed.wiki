@@ -15,6 +15,6 @@ A separate setting in *Options*: **like the interface** by default, or English, 
 - A card's details show the text of the translated printing when it exists.
 - **Prices** are always those of the English printing.
 
-### Japanese boosters
+### Cards from Japan
 
-The cards of a [Japanese booster](Booster-Kinds#japanese-boosters) always come out **in Japanese**, whatever this setting — with the Japanese image even when Scryfall only has a small scan (the case of nearly all of them). Your binder keeps your card language: the collection does not tell languages apart.
+The [cards from Japan](Booster-Kinds#japanese-boosters) hiding in some English boosters (and the cards of a Japanese booster bought before they left the Boosterium) always come out **in Japanese**, whatever this setting — with the Japanese image even when Scryfall only has a small scan (the case of nearly all of them). Your binder keeps your card language: the collection does not tell languages apart.

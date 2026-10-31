@@ -18,7 +18,6 @@ Every booster is drawn from the **real booster configuration** published by MTGJ
 | **Mirran / Phyrexian** | The two faction boosters | Mirrodin Besieged |
 | **Premium** | Premium Foil boosters | Shards of Alara |
 | **Value** | A smaller booster | Bloomburrow |
-| **Japanese boosters** | See below | War of the Spark, Ikoria, Strixhaven |
 | **Box topper** | Never sold: given with each full box opened | 11 sets |
 | **Secret Lair booster** | Made up by the game, see below | Secret Lair |
 
@@ -62,17 +61,19 @@ The game does not sell boxes, but it **counts the boosters you open**, per set a
 
 ## Japanese boosters
 
-The game sells no booster per language. But three sets have a **Japanese booster** whose contents differ from the English one, so it is offered apart (right after its English kind):
+Three sets had a **Japanese booster** holding a few cards found in no other booster. The game sells no booster per language, and those gave the same cards as the English ones, so **the Boosterium does not sell them**. Instead, **their cards of their own hide in the English boosters** of the same kind, at a tenth of their real rate:
 
-| Set | Booster | What it adds | How often |
+| Set | Hides in | The card | How often |
 |---|---|---|---|
-| **War of the Spark** | Japanese draft booster | Each of the 36 planeswalkers may come in an **alternate-art version drawn by a Japanese artist** (Liliana by Yoshitaka Amano among them), in normal or foil | About 1 booster in 2 |
-| **Ikoria** | Japanese draft and collector boosters | The **Godzilla series** (cards no. 370 to 387), bearing the Japanese names of the films' monsters | Draft: 1 in 7; collector: 1 in 4 |
-| **Strixhaven** | Japanese draft and set boosters | The **Japanese Mystical Archive** (STA no. 64 to 126), alternate art by Japanese artists | About 1 in 2 |
+| **War of the Spark** | Draft boosters | An **alternate-art planeswalker drawn by a Japanese artist** (36 cards, Liliana by Yoshitaka Amano among them), sometimes foil | About 1 booster in 20 |
+| **Ikoria** | Draft and collector boosters | A card of the **Japanese Godzilla series** (no. 370 to 387), bearing the Japanese names of the films' monsters | Draft: 1 in 70; collector: 1 in 40 |
+| **Strixhaven** | Draft and set boosters | A **Japanese Mystical Archive** card (STA no. 64 to 126), alternate art by Japanese artists | About 1 in 20 |
 
 How to tell a War of the Spark alternate-art planeswalker: a **★ after its collector number**, a **manga-style illustration**, and the **artist's name written in Japanese** on the card.
 
-Japanese boosters behave like their English kind (reveal order, art cards, curiosities, wrapper). Their cards **come out in Japanese** (name and image), whatever the card language chosen; your binder keeps the card language you chose. Their own cards are collector extras, outside completion.
+Such a card comes on top of the booster's own cards (nothing else changes), last before the token, **in Japanese** (name and image), announced by a ribbon as it is revealed. Your binder keeps the card language you chose. They are collector extras, outside completion; bets ignore them. A note under these boosters, in the Boosterium and the reserve, tells what may hide in them.
+
+Japanese boosters bought before still open as before, their cards in Japanese.
 
 ## Secret Lair
 
