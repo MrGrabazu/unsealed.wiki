@@ -12,7 +12,8 @@ Twice a day, an automated job on GitHub builds the game's data and publishes it 
 When the game starts, it checks in the background whether its data needs a refresh: no data yet, a set missing, the list of sets or booster kinds changed, or data **older than 24 hours**. If so:
 
 1. it downloads the published pack, if it suits this version of the game and is newer than what you have;
-2. otherwise it **builds the data itself**: it downloads MTGJSON's full card file (~180 MB, kept 7 days) and Scryfall's card list, selects the sets, **validates every booster configuration by simulation**, and writes the data. That takes several minutes.
+2. if the published pack is **the one you already have** (your data is a day old, but the next pack is not out yet), it simply keeps playing on it and looks again every hour: nothing is rebuilt on your computer;
+3. only when no usable pack can be had does it **build the data itself**: it downloads MTGJSON's full card file (~180 MB, kept 7 days) and Scryfall's card list, selects the sets, **validates every booster configuration by simulation**, and writes the data. That takes several minutes, at a lower priority so the game stays smooth.
 
 You keep playing on the previous data while it updates; a golden band at the top shows the progress. When it ends, the game reloads its data.
 
@@ -24,7 +25,15 @@ Before a booster enters the game, tens of thousands of boosters are simulated an
 
 ## Card images
 
-Images are downloaded from Scryfall's servers and **kept on disk** (up to 1.5 GB, the oldest removed first), so cards seen once show offline. The images of the boosters in your reserve are **downloaded ahead** in the background, so openings show their cards at once.
+Images are downloaded from Scryfall's servers and **kept on disk** (up to 1.5 GB, the oldest removed first), so cards seen once show offline. The images of the boosters in your reserve are **downloaded ahead** in the background, so openings show their cards at once. For lists where cards are shown small (collection grids, binders, set arts), the game makes **smaller copies** of the images and uses them only when they are as sharp as the original on your screen: it takes far less memory, with the same look.
+
+## Light on your computer
+
+The game is made to stay light while you are not playing:
+- every animation **pauses** while the window is minimized, out of focus, or left alone for a minute, and starts again at your first move;
+- the **music stops** while the window is minimized or out of focus, and fades back in when you return;
+- the 3D opening only draws when something moves;
+- on Windows, a minimized game gives memory back to the system.
 
 ## Game versions
 

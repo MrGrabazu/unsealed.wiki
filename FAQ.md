@@ -27,6 +27,12 @@ The translated image only shows when Scryfall has a good scan of it; otherwise t
 ### How do I show my pull to friends?
 **📤 Share** on a card's details, on an opening's summary or on the Stats screen makes a picture of it: copy it and paste it into Discord (the #medias channel), WhatsApp or anywhere, or save it. See [Sharing a pull](Collection-and-Binders#sharing-a-pull).
 
+### Why did the music stop?
+It stops while the game's window is minimized or out of focus, and fades back in when you return. Its volume, or turning it off, is in *Options*.
+
+### Does the game slow down my computer?
+It is made to stay light: animations pause when you are not looking, the music stops out of focus, and the data is never rebuilt on your computer when the published pack is the one you already have. See [Game Data and Updates](Game-Data-and-Updates#light-on-your-computer).
+
 ### Can I play offline?
 Yes, on the data and images you already have.
 

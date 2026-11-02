@@ -68,7 +68,8 @@ Seals per minute = 1,000 × (1 − e^(−0.001 × buyback value / 1,000))
 
 Details:
 - Only **real market prices** count: cards with an estimated or fallback price earn nothing.
-- The rate is shown next to your balance (« +16 / min »), and each payment rises from it as a golden « +N ».
+- It is paid **once a minute**. In between, the balance keeps rising as the income comes in: a golden « +N » rises from it about each time a whole Seal is earned. The rate is shown next to your balance (« +16 / min »).
+- Nothing is paid while the window is minimized; the payment made when you come back covers the time away.
 - It **keeps earning while the game is closed**, up to **8 hours**. Coming back after at least 5 minutes away shows a small « Welcome back » with what was earned.
 - While a booster is being revealed, the income keeps its previous value (otherwise the rate would give away a big pull).
 - It never costs anything: the more valuable your collection, the more it earns. A reason to keep your best cards.
