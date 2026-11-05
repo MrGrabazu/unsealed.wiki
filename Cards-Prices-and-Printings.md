@@ -37,7 +37,7 @@ Estimated and fallback prices are marked **≈** (with an explanation on the car
 
 The foil effect is the same everywhere and made to look real: a discreet rainbow that drifts slowly, fully visible in a wide band of light sweeping the card (in 3D, the band follows the mouse, as when you tilt a real card).
 
-**Special foils** — galaxy, surge, double rainbow, textured, fracture, halo, oil slick, gilded, silver, mana, neon ink, ripple, and **etched** — have their own effect (star fields, shards, relief, oil, the thin slanting veins of a surge foil, like those of marble…) and their **name on a badge** in the corner of the card. Except etched (a finish), they are separate printings with their own number, drawn at their own rates.
+**Special foils** — galaxy, surge, double rainbow, textured, fracture, halo, oil slick, gilded, silver, mana, neon ink, ripple, and **etched** — have their own effect (star fields, shards, relief, oil, the thin slanting veins of a surge foil, like those of marble, the raised relief of a textured foil, drawn from the light parts of the card's own image…) and their **name on a badge** in the corner of the card. Except etched (a finish), they are separate printings with their own number, drawn at their own rates.
 
 ## Limited print runs
 

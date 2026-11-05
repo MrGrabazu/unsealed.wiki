@@ -28,6 +28,8 @@ A booster is **only used up when you tear it**: until then you can go back to th
 - **Drag** the top card away in any direction (or click, or **Space**): the next one shows. Cards are thick and rigid; foils shimmer as you move the mouse.
 - **Pass a run of cards**: the button at the top passes, in one go, the cards on top of the pile that share the top card's rarity — "Pass the commons", then "Pass the uncommons", "Pass the rares"… (never how many: that would give away what follows) Since cards come in a real booster's order, you can pass the commons and uncommons quickly and reveal the rest by hand. **Foils are never passed** (only non-foil commons, uncommons, rares and mythics): a foil stops the run, so a common foil still shows up on its own — handy when you are completing a set in foil. Passed cards flick off the pile quickly and count as seen; they appear in the column of seen cards, with their *New* badge.
 - The cards you have seen line up in a narrow column on the right edge of the scene (latest on top, click for its details).
+- The **price of the card face up** on the pile shows just under it.
+- Below the pile, the **value of the cards discovered so far against the booster's price** goes up card after card: **red** with what is still missing while they are worth less, **green** with your **profit** once they are worth more. (Not for box toppers, which have no price.)
 - The last card stays a moment, then flies away, and the summary appears.
 
 The 3D opening can be turned off in *Options* (it also falls back to the classic one on computers without WebGL2).

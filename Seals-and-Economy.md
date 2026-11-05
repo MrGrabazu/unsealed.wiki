@@ -28,7 +28,7 @@ Like the real thing, **most boosters lose money**: the average booster gives bac
 
 ## Selling cards
 
-The Boosterium buys any card at **80 % of its current market price** (rounded down), in the finish you own (normal or foil). Some [Curiosities](Curiosities) raise that rate for some cards, never above 100 %.
+The Boosterium buys any card at **80 % of its current market price** (rounded down, but never less than 1 Seal for a card that has a price), in the finish you own (normal or foil). Some [Curiosities](Curiosities) raise that rate for some cards, never above 100 %.
 
 Ways to sell:
 - **One card**: its *Sell* button in the grid of a set, or under each card after an opening.
