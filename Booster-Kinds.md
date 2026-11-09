@@ -47,6 +47,14 @@ In a real Play or Collector booster the art card takes the token's place; here i
 
 Many boosters give cards of **another set**: Special Guests, The List, bonus sheets (Mystical Archive, Retro Artifacts, Multiverse Legends, Expeditions, Masterpieces…), or the Commander cards of a Collector booster. They are drawn at their real rates, and each **series** has its own binder (see [Collection and Binders](Collection-and-Binders#guest-series)).
 
+## Masterpieces
+
+Some sets hid a rare premium series in their boosters, in place of the foil card: **Zendikar Expeditions** (Battle for Zendikar, Oath of the Gatewatch), **Kaladesh Inventions** (Kaladesh, Aether Revolt), **Amonkhet Invocations** (Amonkhet, Hour of Devastation), **Zendikar Rising Expeditions**. They come at their real rates.
+
+**Mythic Edition**: the borderless foil planeswalkers of Guilds of Ravnica, Ravnica Allegiance and War of the Spark (8 per set) were sold in a separate box, never in boosters. The game **slips them into those sets' Draft boosters like the other Masterpieces**, one booster in 144, each planeswalker of the set equally likely. This is an assumed departure from the real product. They have their own binder, like any guest series.
+
+When a Masterpiece shows up during an opening, a black-and-gold ribbon announces it with the name of its series.
+
 ## Box toppers
 
 The game does not sell boxes, but it **counts the boosters you open**, per set and kind. Every time you have opened a **full box** of a kind whose real box holds a box topper, you get that **box topper**, as with a real box:
