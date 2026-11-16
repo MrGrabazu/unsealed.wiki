@@ -43,6 +43,8 @@ Recent sets have **art cards** (an illustration, sometimes with a gold-stamped a
 
 In a real Play or Collector booster the art card takes the token's place; here it comes along with it. Art cards have their own binder section, outside completion; the signed version has a golden sheen and a *Signed* badge.
 
+Many art cards are **landscape illustrations printed on their side**, and a few are printed upside down. The game knows which way each one is read: in the 3D opening the card is revealed as it lies in the booster, then turns the right way; in the lists it keeps its card shape (upside-down ones are set right); its details open already turned.
+
 ## Guest cards
 
 Many boosters give cards of **another set**: Special Guests, The List, bonus sheets (Mystical Archive, Retro Artifacts, Multiverse Legends, Expeditions, Masterpieces…), or the Commander cards of a Collector booster. They are drawn at their real rates, and each **series** has its own binder (see [Collection and Binders](Collection-and-Binders#guest-series)).

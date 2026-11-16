@@ -33,8 +33,10 @@ The views of a set:
 | **Groups** | Cycles, story spotlights and our own groups — only for sets that have some |
 | **Scenes** | Scenes made of several cards — only for sets that have some |
 | **Assemblies** | Unstable's augments and hosts |
+| **History** | Everything the set's boosters gave you — once you have opened one |
+| **Chronicle** | The set's story, chapter by chapter — only for sets whose story is written |
 
-The last three are described in [Groups, Scenes and Assemblies](Groups-Scenes-and-Assemblies).
+Groups, Scenes and Assemblies are described in [Groups, Scenes and Assemblies](Groups-Scenes-and-Assemblies).
 
 ### The binder
 
@@ -62,6 +64,26 @@ The last three are described in [Groups, Scenes and Assemblies](Groups-Scenes-an
 
 The same cards in a grid, with filters (owned, missing, foil…) and a **Sell** button on each card. Foil copies shimmer, and show their foil price.
 
+### The set's history
+
+Everything the set's boosters ever gave you, read from your openings:
+
+- **By booster** (default): the boosters opened day by day, newest first, each with its time, kind, new cards, value when pulled and **gain or loss on what it cost** (*Given* for a reward or a box topper), then its cards (click one for its details). Filters by booster kind and *All cards / New cards / Rares and up*; 20 boosters at a time.
+- **By card**: one row per card pulled, with the first and last time, how many times, how many in foil and the best price when pulled; search, and sort by clicking a column.
+- On the right, **your story with this set**: first booster, boosters opened, cards pulled (and different ones), value pulled, spent and return, best card and best booster.
+
+What each booster cost is kept from version 1.0.5 on: older boosters show no gain or loss, and the spent and return count only the boosters whose cost is known.
+
+### The chronicle
+
+For the sets whose story is written (Bloomburrow, Aetherdrift, Duskmourn, Lorwyn Eclipsed, Edge of Eternities, Reality Fracture, The Lost Caverns of Ixalan, Murders at Karlov Manor, March of the Machine, Outlaws of Thunder Junction, Secrets of Strixhaven, Tarkir: Dragonstorm, Wilds of Eldraine), the **Chronicle** tells it from beginning to end, in eight chapters.
+
+- It is an **open book**: a chapter flows from page to page, opens on an engraved illustration (a card of the set, its artist credited — click it for the card) and ends with the cards of the chapter. Turn the pages with **‹ ›** or **← / →**; the pages turn like real leaves.
+- A chapter **opens once you own its key cards** (any printing of them in the set, in either finish); the first one is usually open from the start. A sealed chapter shows only its title and the cards it still needs.
+- On the right: the plane, the year, the chapters open, and the characters, each shown by a card of the set with their role.
+- In the Boosterium, under a set's products, **The world** sums up its plane, with **Read the chronicle →**.
+
+The texts are written for the game, from the facts of the story.
 ## All sets
 
 The first entry of the set list: **every card you own** in one grid, each with its set, sortable by price (of the finish you own), rarity, name, set or number of copies — handy to spot what to sell.
@@ -88,6 +110,7 @@ Click any card for its details:
 - **every printing** of the card (set, number, year, price, whether it is in the game, copies owned).
 - **Double-faced cards**: a *Turn over* button (also in the collection and during openings).
 - **Cards printed sideways** (split cards, Rooms, battles, planes, aftermath and flip cards): a round button turns the image to read it.
+- **Art cards** printed sideways or upside down open already turned the right way; the round button shows them as printed.
 - **📤 Share**, under the image: see [Sharing a pull](#sharing-a-pull).
 
 ## Sharing a pull

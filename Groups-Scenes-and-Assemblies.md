@@ -28,6 +28,7 @@ The view shows one plate per group (its gauge, its cards side by side — missin
 ### Our groups
 
 - **The Nine** (The Lord of the Rings): the nine Ringwraiths, each from its normal illustration to its borderless version, paired by artist.
+- **The Great Eagles** (The Lord of the Rings): Gwaihir, Landroval and Meneldor, the three eagles who carry Frodo and Sam away from Mount Doom, each from its plain printing to its showcase version.
 - **The Umbras** (Ultimate Masters): its six totem armors — Hyena, Mammoth, Eel, Boar, Snake, Spider.
 - **The Zombie's Four Seasons** (Unstable): the four versions of Extremely Slow Zombie (no. 54a to 54d), one per season.
 - **The Doctors** (Doctor Who): the fifteen Doctors, from the First to the Thirteenth in the show's order (the War Doctor after the Eighth, the Fugitive Doctor last), each from its plain printing to its serialized one.
@@ -40,7 +41,8 @@ Cycles have their own achievements (from 1 to 500 cycles, every cycle of a set, 
 
 A **scene** is one illustration spread over several borderless cards that form it again when laid edge to edge — Bilbo's birthday party over six cards of The Lord of the Rings.
 
-- **30 scenes** in Unglued, The Lord of the Rings, The Hobbit, Assassin's Creed, Marvel Super Heroes, Spider-Man, Avatar: The Last Airbender, Teenage Mutant Ninja Turtles and Reality Fracture.
+- **35 scenes** in Unglued, The Lord of the Rings, The Hobbit, Assassin's Creed, Marvel Super Heroes, Spider-Man, Avatar: The Last Airbender, Avatar Eternal, Teenage Mutant Ninja Turtles, Reality Fracture and Murders at Karlov Manor.
+- Some are made of **art cards**: Murders at Karlov Manor's crime scene (its five Clue art cards in a row), Marvel Super Heroes' two 3 × 3 paintings (the Avengers and their foes, and Thanos), and Avatar Eternal's two 3 × 2 paintings. A signed art card counts as foil there.
 - Reality Fracture's five **towers**: three full-art basic lands each, stacked.
 - Unglued's **B.F.M. (Big Furry Monster)**: its two halves side by side.
 - Some scenes use the **back face** of double-faced cards.
