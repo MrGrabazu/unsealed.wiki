@@ -76,14 +76,14 @@ What each booster cost is kept from version 1.0.5 on: older boosters show no gai
 
 ### The chronicle
 
-For the sets whose story is written (Bloomburrow, Aetherdrift, Duskmourn, Lorwyn Eclipsed, Edge of Eternities, Reality Fracture, The Lost Caverns of Ixalan, Murders at Karlov Manor, March of the Machine, Outlaws of Thunder Junction, Secrets of Strixhaven, Tarkir: Dragonstorm, Wilds of Eldraine), the **Chronicle** tells it from beginning to end, in eight chapters.
+For the sets whose story is written — 108 of them, nearly every set with a story of its own, from Arabian Nights, Antiquities and Legends to the latest expansions — the **Chronicle** tells it from beginning to end, in eight chapters.
 
 - It is an **open book**: a chapter flows from page to page, opens on an engraved illustration (a card of the set, its artist credited — click it for the card) and ends with the cards of the chapter. Turn the pages with **‹ ›** or **← / →**; the pages turn like real leaves.
 - A chapter **opens once you own its key cards** (any printing of them in the set, in either finish); the first one is usually open from the start. A sealed chapter shows only its title and the cards it still needs.
 - On the right: the plane, the year, the chapters open, and the characters, each shown by a card of the set with their role.
 - In the Boosterium, under a set's products, **The world** sums up its plane, with **Read the chronicle →**.
 
-The texts are written for the game, from the facts of the story.
+The texts are written for the game, from the facts of the story, in five languages; in each, characters, places and peoples are named as the official card translations name them.
 ## All sets
 
 The first entry of the set list: **every card you own** in one grid, each with its set, sortable by price (of the finish you own), rarity, name, set or number of copies — handy to spot what to sell.

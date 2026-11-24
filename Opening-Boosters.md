@@ -76,9 +76,14 @@ When the last card is gone, the summary shows:
 
 ## Batches (×10, ×100)
 
-Opens many boosters in a row with a fast animation that **slows down only on the big cards** (mythics, rare foils, cards worth 500 Seals or more). Below the booster being opened, the boosters already opened pile up (latest on top), each with its value, its new cards and its cards in small; click one for its details. The batch stops cleanly if your stock runs out.
+Opens many boosters in a row, **one after the other, each like a quick opening**: the first shows at once, its cards dealt face up one after the other, then the next comes (already drawn, its images loaded, so there is no wait). A golden gauge shows how far the batch is. Big cards (mythics, rare foils, cards worth 500 Seals or more) glow.
 
-The final summary gives the total value, the new cards, the best pulls, and *Sell the set's duplicates*. Achievement notifications wait until the summary, so nothing is spoiled.
+- **Between boosters**: a slider sets the pause between two boosters, from 0 to 5 s by half-seconds (0.5 s by default, remembered).
+- **Pause / Resume** stops between two boosters; opening a card's details (click it) pauses the batch too, until you close them.
+- **Skip to summary** opens the rest at once.
+- Below the booster being opened, the boosters already opened pile up (latest on top), each with its value, its new cards and its cards in small; click one for its details. The batch stops cleanly if your stock runs out, and leaving the screen stops it.
+
+The final summary gives the total value, the best pulls, **every new card and every new foil** of the batch (in two folded sections), and *Sell the set's duplicates*. Then **Open the next 10** (or 100) keeps you in fast mode, or, with fewer boosters left, the next one opens quickly. Achievement notifications and curiosities wait until the summary, so nothing is spoiled.
 
 ## Achievements and spoilers
 

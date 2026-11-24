@@ -32,6 +32,8 @@ The view shows one plate per group (its gauge, its cards side by side — missin
 - **The Umbras** (Ultimate Masters): its six totem armors — Hyena, Mammoth, Eel, Boar, Snake, Spider.
 - **The Zombie's Four Seasons** (Unstable): the four versions of Extremely Slow Zombie (no. 54a to 54d), one per season.
 - **The Doctors** (Doctor Who): the fifteen Doctors, from the First to the Thirteenth in the show's order (the War Doctor after the Eighth, the Fugitive Doctor last), each from its plain printing to its serialized one.
+- **The Planets** (Star Trek): its ten Planet lands, with the surge foil versions of Earth, Risa and Vulcan as their premium printings.
+- **The Spacecraft** (Star Trek): its seventeen Spacecraft artifacts, each from its plain printing to its extended and borderless showcase versions when it has them.
 
 ### Achievements
 
@@ -41,7 +43,7 @@ Cycles have their own achievements (from 1 to 500 cycles, every cycle of a set, 
 
 A **scene** is one illustration spread over several borderless cards that form it again when laid edge to edge — Bilbo's birthday party over six cards of The Lord of the Rings.
 
-- **35 scenes** in Unglued, The Lord of the Rings, The Hobbit, Assassin's Creed, Marvel Super Heroes, Spider-Man, Avatar: The Last Airbender, Avatar Eternal, Teenage Mutant Ninja Turtles, Reality Fracture and Murders at Karlov Manor.
+- **39 scenes** in Unglued, The Lord of the Rings, The Hobbit, Assassin's Creed, Marvel Super Heroes, Spider-Man, Avatar: The Last Airbender, Avatar Eternal, Teenage Mutant Ninja Turtles, Reality Fracture, Murders at Karlov Manor and Star Trek (its four borderless paintings: Voyager and the Borg, Deep Space Nine, the Mirror Universe, Data and Locutus).
 - Some are made of **art cards**: Murders at Karlov Manor's crime scene (its five Clue art cards in a row), Marvel Super Heroes' two 3 × 3 paintings (the Avengers and their foes, and Thanos), and Avatar Eternal's two 3 × 2 paintings. A signed art card counts as foil there.
 - Reality Fracture's five **towers**: three full-art basic lands each, stacked.
 - Unglued's **B.F.M. (Big Furry Monster)**: its two halves side by side.
