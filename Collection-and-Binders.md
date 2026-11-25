@@ -8,6 +8,7 @@ Your bookcase: every set you own at least one card of (tokens and art cards incl
 
 - A binder's spine has its set's cover (color and material), its set symbol, its name on a paper label, and its code.
 - Its **thickness** follows its number of pages (9 cards a page); a **complete** set has a gilded band.
+- A binder at **100 %** — every card of every section (collector extras, tokens, art cards, box toppers, guests) owned, in foil whenever it exists in foil — also wears a **gold crown** ♛ under its set symbol: nothing is left to collect there.
 - **Hover** a binder for its card: completion, rares and mythics, collector extras, tokens, art cards, copies (and foils), boosters opened, market value, buyback value and best card.
 - **Click** it to open its binder.
 

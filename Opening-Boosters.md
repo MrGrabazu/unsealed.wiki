@@ -31,7 +31,7 @@ A booster is **only used up when you tear it**: until then you can go back to th
 - An **art card** printed on its side or upside down shows as it lies in the booster, then turns to be read the right way.
 - The **price of the card face up** on the pile shows just under it.
 - Below the pile, the **value of the cards discovered so far against the booster's price** goes up card after card: **red** with what is still missing while they are worth less, **green** with your **profit** once they are worth more. (Not for box toppers, which have no price.)
-- The last card stays a moment, then flies away, and the summary appears.
+- The **last card stays on the pile** until you send it away like the others (it is often the one that matters, so take your time); passing a run never takes it. Then the summary appears.
 
 The 3D opening can be turned off in *Options* (it also falls back to the classic one on computers without WebGL2).
 

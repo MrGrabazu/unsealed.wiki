@@ -51,4 +51,4 @@ The game is not code-signed (that costs money). Windows: *More info* → *Run an
 No. *Unsealed is unofficial Fan Content permitted under the Fan Content Policy. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.*
 
 ### Where can I talk about the game or report a bug?
-On the Discord *The Boosterium* (link in the game's *About* screen), or in this repository's issues.
+On the Discord *The Boosterium* (link in the game's *About* screen), or in this repository's issues. The *About* screen also has a button to this guide.
