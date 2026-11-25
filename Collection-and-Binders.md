@@ -77,7 +77,7 @@ What each booster cost is kept from version 1.0.5 on: older boosters show no gai
 
 ### The chronicle
 
-For the sets whose story is written — 108 of them, nearly every set with a story of its own, from Arabian Nights, Antiquities and Legends to the latest expansions — the **Chronicle** tells it from beginning to end, in eight chapters.
+For the sets whose story is written — 117 of them, every set with a story of its own, from Arabian Nights, Antiquities and Legends to the latest expansions, Conspiracy and Unstable included — the **Chronicle** tells it from beginning to end, in eight chapters.
 
 - It is an **open book**: a chapter flows from page to page, opens on an engraved illustration (a card of the set, its artist credited — click it for the card) and ends with the cards of the chapter. Turn the pages with **‹ ›** or **← / →**; the pages turn like real leaves.
 - A chapter **opens once you own its key cards** (any printing of them in the set, in either finish); the first one is usually open from the start. A sealed chapter shows only its title and the cards it still needs.
